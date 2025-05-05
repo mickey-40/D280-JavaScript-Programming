@@ -514,5 +514,15 @@
   <div style="flex: 1; padding: 20px; border-left: 2px solid #ccc;">
     <h2>Country Information</h2>
     <p>{{ selectedCountry }}</p>
+
+    <div *ngIf="countryInfo">
+      <p><strong>Name:</strong> {{ countryInfo.name }}</p>
+      <p><strong>Capital:</strong> {{ countryInfo.capital }}</p>
+      <p><strong>Region:</strong> {{ countryInfo.region }}</p>
+      <p><strong>Income Level:</strong> {{ countryInfo.income }}</p>
+      <p><strong>Longitude:</strong> {{ countryInfo.longitude }}</p>
+      <p><strong>Latitude:</strong> {{ countryInfo.latitude }}</p>
+    </div>
   </div>
+
 </div>
